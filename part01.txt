@@ -1561,4 +1561,4 @@
         <div class="side-actions">
           <button class="navbtn" id="bgBtn" type="button">خلفية جديدة</button>
           <button class="navbtn" id="settingsBtn" type="button">المظهر والخلفية</button>
-          <button class="install-nav i
+          <button class="install-nav install-trigge
